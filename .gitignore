@@ -1,0 +1,23 @@
+# Ambientes virtuais
+.venv/
+.venv_backup/
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos de backup
+*_backup*.py
+
+# Editores
+.vscode/
+.idea/
+
+# Arquivos temporários
+*.tmp
+*.swp
+
+# Configurações locais
+.env
